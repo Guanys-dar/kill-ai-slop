@@ -1,0 +1,17 @@
+{
+  "name": "kill-ai-slop",
+  "displayName": "Kill AI Slop",
+  "version": "1.0.0",
+  "description": "Remove AI slop (去 AI 味) from slides, reports, charts, diagrams, and memos so they read like concise, natural human writing without losing factual accuracy. Built with Gemini.",
+  "author": {
+    "name": "Guanys-dar (with Gemini)",
+    "url": "https://github.com/Guanys-dar"
+  },
+  "homepage": "https://github.com/Guanys-dar/kill-ai-slop",
+  "repository": "https://github.com/Guanys-dar/kill-ai-slop",
+  "suggestedPrompts": [
+    "Rewrite this deck to remove AI slop while keeping all numbers and data boundaries intact",
+    "Audit this report and its chart labels for jargon inflation, bold-prefix padding, and meta leakage",
+    "Polish this memo so it sounds like a sharp human speaking in a team sync, not a consultant template"
+  ]
+}
